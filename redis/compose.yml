@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# rev 10 (2026-12-23): tidy handling (check=126ms, ref=4dc4)
